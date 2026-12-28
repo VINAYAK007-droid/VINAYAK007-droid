@@ -1,95 +1,56 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:E10600&height=240&section=header&text=VINAYAK&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=%F0%9F%8F%81%20Learning%20by%20building%20%F0%9F%8F%81&descAlignY=60&descSize=20" width="100%" alt="Vinayak: Learning by building" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=180&text=VINAYAK&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Learning%20by%20building&descAlignY=70&descSize=17" width="100%" alt="Vinayak: Learning by building" />
 </p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=4" width="100%" alt="" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILD-VINAYAK007--droid-E10600?style=for-the-badge&labelColor=000000" alt="Build: VINAYAK007-droid" />
-  <img src="https://img.shields.io/badge/STAGE-First%20Year-E10600?style=for-the-badge&labelColor=000000" alt="First year" />
-  <img src="https://img.shields.io/badge/STATUS-Under%20Construction-E10600?style=for-the-badge&labelColor=000000" alt="Under construction" />
+  <img src="https://img.shields.io/badge/Pillai%20College%20of%20Engineering-Mechanical%2C%20First%20Year-E10600?style=flat-square&labelColor=111111" alt="Pillai College of Engineering, first-year Mechanical" />
+  <img src="https://img.shields.io/badge/New%20Panvel-India-E10600?style=flat-square&labelColor=111111" alt="New Panvel, India" />
+  <a href="mailto:vinayak26mech@student.pillai.edu.in"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-E10600?style=flat-square&labelColor=111111&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-~~~text
-                      ______________
-                 ____/   |          \____
-          ______/        |               \______
-         |___    ____                  ____    _|
-             \__/ () \________________/ () \__/
-                \____/                \____/
+## 01 / About
 
-          VEHICLE: VINAYAK   |   FUEL: CURIOSITY
-~~~
+I'm a first-year Mechanical Engineering student at Pillai College of Engineering, New Panvel. My interests sit where **design, software and vehicles** meet, and I'm building the fundamentals through Python, C++ and AutoCAD.
 
-## 📋 Spec Sheet
+## 02 / Interests
 
-| Part | Specification |
+| Design | Software | Mobility |
+| :--- | :--- | :--- |
+| CAD and product design | Coding and software development | Electric vehicles and automobiles |
+
+## 03 / Currently Learning
+
+| Subject | Area | Stage |
+| :--- | :--- | :--- |
+| Python | Programming | Learning |
+| C++ | Programming | Learning |
+| AutoCAD | Design | Learning |
+
+## 04 / Tech Stack
+
+| Category | Tools |
 | :--- | :--- |
-| 🧑‍🔧 **Engineer** | Vinayak |
-| ⚙️ **Chassis** | Mechanical Engineering, first year |
-| 🏫 **Factory** | Pillai College of Engineering |
-| 📍 **Home track** | New Panvel, India |
-| 🧭 **Guiding rule** | Learning by building |
+| Languages (learning) | `Python` `C++` |
+| Design (learning) | `AutoCAD` |
+| Development tools | `Git` `GitHub` `VS Code` |
 
-## 🗺️ Blueprint
+## 05 / Participation
 
-~~~mermaid
-mindmap
-  root((Vinayak))
-    Design
-      CAD
-      Product design
-      AutoCAD
-    Code
-      Python
-      C++
-      Software development
-    Machines
-      Electric vehicles
-      Automobiles
-~~~
+**Skill Enhancement Day**, Pillai University, 26 September 2026<br>
+Certificates of participation with:
 
-## 🧰 The Garage
+- Spark Racing Team PCE
+- Mathematics and Statistics Association
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=E10600" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-000000?style=for-the-badge&logo=cplusplus&logoColor=E10600" alt="C++" />
-  <img src="https://img.shields.io/badge/AutoCAD-000000?style=for-the-badge" alt="AutoCAD" />
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=E10600" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=E10600" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge" alt="VS Code" />
-</p>
+## 06 / Collaborate
 
-## 🚥 Dashboard Lights
+I'm open to internships and collaboration. You can reach me at [vinayak26mech@student.pillai.edu.in](mailto:vinayak26mech@student.pillai.edu.in).
 
-| System | Light | Reading |
-| :--- | :---: | :--- |
-| Python | 🔴 | Learning |
-| C++ | 🔴 | Learning |
-| AutoCAD | 🔴 | Learning |
+---
 
-## 🏆 Pit Wall
+| Drawn by | Discipline | Location | Revision |
+| :---: | :---: | :---: | :---: |
+| Vinayak | Mechanical Engineering | New Panvel, India | Year 1 |
 
-<details>
-<summary><b>🏎️ Pit stop 1: Spark Racing Team PCE</b></summary>
-<br>
-
-Certificate of Participation, Skill Enhancement Day, Pillai University, 26 September 2026.
-
-</details>
-
-<details>
-<summary><b>📊 Pit stop 2: Mathematics and Statistics Association</b></summary>
-<br>
-
-Certificate of Participation, Skill Enhancement Day, Pillai University, 26 September 2026.
-
-</details>
-
-## 📻 Radio the Garage
-
-**Open to internships and collaboration.** Have something to build? Send a message.
-
-<p align="center">
-  <a href="mailto:vinayak26mech@student.pillai.edu.in"><img src="https://img.shields.io/badge/vinayak26mech%40student.pillai.edu.in-E10600?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vinayak" /></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:E10600&height=130&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=E10600&height=4" width="100%" alt="" />
