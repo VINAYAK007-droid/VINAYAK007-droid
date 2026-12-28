@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=E10600&height=220&section=header&text=Vinayak&fontSize=55&fontColor=ffffff&desc=Learning%20by%20building&descAlignY=55&descSize=18" width="100%" alt="Vinayak" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=E10600&height=220&section=header&text=Vinayak&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Learning%20by%20building&descAlignY=60&descSize=18" width="100%" alt="Vinayak" />
 </p>
 
 <p align="center">
@@ -57,5 +57,6 @@ learning:
 ~~~
 
 <p align="center"><i>"Learning by building"</i></p>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=E10600&height=120&section=footer" width="100%" alt="" />
